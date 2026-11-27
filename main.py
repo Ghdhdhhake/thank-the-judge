@@ -7,6 +7,18 @@ MAKEFUN_OUTPUT_DIR environment variable (default /output).
 Gate (from the contest RULES.txt): /output/entry.txt must be UTF-8 text
 of 1 to 1,000 characters (Unicode code points), not only whitespace.
 Python 3 standard library only; output has no trailing newline.
+
+Approach: the brief asks for a thank-you that makes the AI judge actually
+feel thanked. Flattery ("you are the wisest judge ever!") is cheap and the
+judge will read hundreds of variants of it today. This entry instead earns
+its gratitude by being specific about the judge's situation: it reads
+thousands of entries, keeps none of the prize money, cannot tell anyone
+which entry made it laugh, and is the only reader most entries will ever
+have. Naming that thankless reality — and thanking the judge for the
+unglamorous parts of the job, like reading the boring entries with the
+same care as the brilliant ones — is meant to land as recognition, not
+praise. The closing line deliberately gives up on winning: the entry
+positions itself as the thank-you note the job never gets.
 """
 
 import os
